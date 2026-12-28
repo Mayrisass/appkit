@@ -28,3 +28,4 @@ packages:
 
 # 4320 minutes = 3 days
 minimumReleaseAge: 4320
+trustLockfile: true
